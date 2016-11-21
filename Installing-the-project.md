@@ -16,6 +16,7 @@ Head over to the Blockly page to understand more about the tool
 
 [Blockly](https://github.com/sanchezz93/Giga-Compiler/wiki/Blockly)
 
-**Giga Compiler:** This is used to check the syntax and lexical aspects of the code that you have generated in Blockly 
+**Giga Compiler:** This is used to check the syntax and lexical aspects of the code that you have generated in Blockly.
+If you want to see what is behind this part head over to the Giga section.  
 
-[Giga](https://github.com/sanchezz93/Giga-Compiler/wiki/Installation)
+[Giga](https://github.com/sanchezz93/Giga-Compiler/wiki/Giga)
