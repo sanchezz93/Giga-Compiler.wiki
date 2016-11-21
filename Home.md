@@ -5,7 +5,7 @@ Welcome to the Giga-Compiler wiki!
 Project’s purpose and vision
 Giga’s vision is to make a programming language that can be easily used and that can also be easy to understand. This language uses Google’s web-based visual programming editor, Blockly, as it’s front-end and Python as it’s back-end.
 
-![](http://imgur.com/EqjFji8)
+![](http://i.imgur.com/EqjFji8.png)
 
 
 # Language’s objective and application area
