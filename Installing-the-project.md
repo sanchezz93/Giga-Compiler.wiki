@@ -14,4 +14,8 @@ that have been developed for the project.
 **Blockly :** To generate the code that is going to used by the compiler. 
 Head over to the Blockly page to understand more about the tool 
 
+[Blockly](https://github.com/sanchezz93/Giga-Compiler/wiki/Blockly)
+
 **Giga Compiler:** This is used to check the syntax and lexical aspects of the code that you have generated in Blockly 
+
+[Giga](https://github.com/sanchezz93/Giga-Compiler/wiki/Installation)
