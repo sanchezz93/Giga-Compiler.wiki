@@ -5,3 +5,5 @@ In order to run the Giga code, you need to have a file with .giga extension with
 Run the following command 
 
 `python Giga.py testFile.giga `
+
+** Then you have run your first Giga program **
