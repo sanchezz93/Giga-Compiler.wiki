@@ -22,8 +22,15 @@ You can define variables, while loops, functions, arrays ( one dimensional ) ,co
 ![This are the functions that we have defined](http://i.imgur.com/lf3hfhS.png)
 
 In order to use this functions you just need to drag and drop all of the blocks which you wish to join together. 
-After you're done you can save your work, or even if you're not finished 
+After you're done you can save your work, or even if you're not finished you can Export the blocks to XML and save it in a file. There's two xml files that you can try to import to test the project.
 
+![Giga Export/Import](http://i.imgur.com/T9Y6WLx.png)
+
+Then when you're done, you can convert the blocks you have to the Giga language.
+
+![Giga Code](http://i.imgur.com/IYruQ5g.png)
+
+Generate a file with the extension giga in a directory which you have the Giga.py and then go to the Giga reference for the final step. 
 
 
 
