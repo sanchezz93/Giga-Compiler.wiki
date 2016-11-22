@@ -9,4 +9,12 @@ Blockly uses blocks that link together to make writing code easier, and can gene
 In order to generate your own Blockly blocks you need to head over to the Blockly factory.
 We recommend that you see this video before you start generating your own blocks.
 
-[!](Youtube link)
+[Youtube Link](https://www.youtube.com/watch?v=s2_xaEvcVI0)
+
+After the blocks have been built and you have generated all of your personal blocks you have 
+to create site in which you can enter that Blockly block. For example the following html site 
+
+![This is Blockly environment ](http://i.imgur.com/P5eYMXj.png)
+
+We have generated our own functions 
+
