@@ -6,4 +6,7 @@ Blockly uses blocks that link together to make writing code easier, and can gene
 
 # How we changed our Blockly 
 
-In order to generate 
+In order to generate your own Blockly blocks you need to head over to the Blockly factory.
+We recommend that you see this video before you start generating your own blocks.
+
+[!](Youtube link)
