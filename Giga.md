@@ -6,4 +6,4 @@ Run the following command
 
 `python Giga.py testFile.giga `
 
-**Then you have run your first Giga program**
+**Then you have run your first Giga program!!! 💯 **
