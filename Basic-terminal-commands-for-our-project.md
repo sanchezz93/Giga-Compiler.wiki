@@ -3,7 +3,7 @@ All of these commands are for macOS. You can search for the equivalent commands 
 # Cd 
 The cd command is used to navigate the terminal in macOS, for example:
  
-`~: cd  Documents/School/Compilers/Giga-Compiler/Final`
+`cd  Documents/School/Compilers/Giga-Compiler/Final`
 
 This will redirect you to the final folder.
 
