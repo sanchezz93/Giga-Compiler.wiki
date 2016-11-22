@@ -1,5 +1,3 @@
-# Blockly
-
 Blockly is a client-side JavaScript library for creating visual block programming editors. It is a project of Google and is open-source under the Apache 2.0 License. It runs in a web browser, and resembles Scratch.
 
 Blockly uses blocks that link together to make writing code easier, and can generate JavaScript, Python, PHP or Dart code. It can also be customised to generate code in any computer language. 
@@ -22,6 +20,11 @@ You can define variables, while loops, functions, arrays ( one dimensional ) ,co
 
 
 ![This are the functions that we have defined](http://i.imgur.com/lf3hfhS.png)
+
+In order to use this functions you just need to drag and drop all of the blocks which you wish to join together. 
+After you're done you can save your work, or even if you're not finished 
+
+
 
 
 
