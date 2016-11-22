@@ -16,5 +16,12 @@ to create site in which you can enter that Blockly block. For example the follow
 
 ![This is Blockly environment ](http://i.imgur.com/P5eYMXj.png)
 
-We have generated our own functions 
+We have generated our own functions that helps us fulfill all of the things that our project can do. If you want to export your code generated in Blockly and perceive it as your own, you will have to do the generators of that code part. 
+
+You can define variables, while loops, functions, arrays ( one dimensional ) ,constants, etc. 
+
+
+![This are the functions that we have defined](http://i.imgur.com/lf3hfhS.png)
+
+
 
